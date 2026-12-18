@@ -1,0 +1,32 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "AcompanhamentoDetalhes",
+  "type": "object",
+  "required": ["id", "adoptionId", "adopterId", "adopterName", "animalId", "animalName", "periodDays", "performedAt", "methods", "mediaFiles"],
+  "properties": {
+    "id": { "type": "integer" },
+    "adoptionId": { "type": "integer" },
+    "adopterId": { "type": "integer" },
+    "adopterName": { "type": "string" },
+    "animalId": { "type": "integer" },
+    "animalName": { "type": "string" },
+    "periodDays": { "enum": [7, 30, 60, 90, 180, 365] },
+    "performedAt": {},
+    "animalWithAdopter": { "type": ["boolean", "null"] },
+    "animalHealthy": { "type": ["boolean", "null"] },
+    "animalReturned": { "type": ["boolean", "null"] },
+    "animalNotFound": { "type": ["boolean", "null"] },
+    "methods": {
+      "type": "array",
+      "items": { "enum": ["IN_PERSON", "PHOTOS", "VIDEOS"] }
+    },
+    "mediaFiles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["index", "fileName", "contentType", "sizeBytes", "downloadUrl"]
+      }
+    },
+    "notes": { "type": ["string", "null"] }
+  }
+}

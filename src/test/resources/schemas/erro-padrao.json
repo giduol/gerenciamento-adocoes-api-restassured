@@ -1,0 +1,13 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "StandardError",
+  "type": "object",
+  "required": ["timestamp", "status", "error", "message", "path"],
+  "properties": {
+    "timestamp": { "type": "string" },
+    "status": { "type": "integer" },
+    "error": { "type": "string" },
+    "message": { "type": "string" },
+    "path": { "type": "string" }
+  }
+}

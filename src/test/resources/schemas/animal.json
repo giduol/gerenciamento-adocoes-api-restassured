@@ -1,0 +1,16 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "AnimalDetalhes",
+  "type": "object",
+  "required": ["id", "name", "species", "birthDate", "breed", "specialCharacteristics", "knownDiseases", "registrationDate"],
+  "properties": {
+    "id": { "type": "integer" },
+    "name": { "type": "string" },
+    "species": { "type": ["string", "null"] },
+    "birthDate": {},
+    "breed": { "type": ["string", "null"] },
+    "specialCharacteristics": { "type": ["string", "null"] },
+    "knownDiseases": { "type": ["string", "null"] },
+    "registrationDate": {}
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "AdocaoDetalhes",
+  "type": "object",
+  "required": ["id", "ong", "animal", "adotante", "adoptionDate", "status"],
+  "properties": {
+    "id": { "type": "integer" },
+    "ong": { "type": "object", "required": ["id", "name"] },
+    "animal": { "type": "object", "required": ["id", "name"] },
+    "adotante": { "type": "object", "required": ["id", "name", "cpf"] },
+    "adoptionDocument": { "type": ["string", "null"] },
+    "adoptionDate": {},
+    "status": { "enum": ["PENDENTE", "APROVADA", "REJEITADA", "CANCELADA", "CONCLUIDA", null] }
+  }
+}

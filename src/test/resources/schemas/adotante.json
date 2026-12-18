@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "AdotanteDetalhes",
+  "type": "object",
+  "required": ["id", "name", "cpf", "address", "email", "phone", "registrationDate"],
+  "properties": {
+    "id": { "type": "integer" },
+    "name": { "type": "string" },
+    "cpf": { "type": "string" },
+    "address": { "type": "string" },
+    "email": { "type": "string" },
+    "phone": { "type": "string" },
+    "registrationDate": {}
+  }
+}

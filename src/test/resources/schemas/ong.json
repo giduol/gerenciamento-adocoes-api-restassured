@@ -1,0 +1,15 @@
+{
+  "$schema": "http://json-schema.org/draft-04/schema#",
+  "title": "OngDetalhes",
+  "type": "object",
+  "required": ["id", "name", "cnpj", "email", "contact", "phone", "registrationDate"],
+  "properties": {
+    "id": { "type": "integer" },
+    "name": { "type": "string" },
+    "cnpj": { "type": ["string", "null"] },
+    "email": { "type": "string" },
+    "contact": { "type": "string" },
+    "phone": { "type": "string" },
+    "registrationDate": {}
+  }
+}
